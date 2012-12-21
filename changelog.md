@@ -1,4 +1,5 @@
-# 2012-21-12 MaxSite CMS 0.802
+**2012-21-12 MaxSite CMS 0.802**
+
 	* Поправлен немецкий перевод: common/language/de-f.php
 	* Увеличен отступ для img.left и img.right
 	* Можно указать main-шаблон для type-данных: main/type/home/main.php
