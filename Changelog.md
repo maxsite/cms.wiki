@@ -1,4 +1,12 @@
-**2012-21-12 MaxSite CMS 0.802**
+**MaxSite CMS 0.803 23-12-2012**
+* Поправлена форма admin-логина 
+* В HEAD добавлен <meta name="viewport" content="width=device-width, initial-scale=1.0">
+* В Page_out новый метод cell_sep() - пустая ячейка-разделитель
+* Новый collunn.less - стили иммитации колонок
+* Новый placehold.png - для «заглушек»-картинок
+
+
+**MaxSite CMS 0.80 22012-21-12**
 
 * Поправлен немецкий перевод: common/language/de-f.php
 * Увеличен отступ для img.left и img.right
