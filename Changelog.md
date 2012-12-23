@@ -1,7 +1,6 @@
-
 **MaxSite CMS 0.804 23-12-2012**
 * Вернул потерявшиеся опции настройкиминиатюры записи
-* Убрал ссылкуна http://maxsite.org/ из компонента footer-copy-stat
+* Убрал ссылку на http://maxsite.org/ из компонента footer-copy-stat
 
 
 **MaxSite CMS 0.803 23-12-2012**
