@@ -6,7 +6,7 @@
 * Новый placehold.png - для «заглушек»-картинок
 
 
-**MaxSite CMS 0.80 22012-21-12**
+**MaxSite CMS 0.802 21-12-2012**
 
 * Поправлен немецкий перевод: common/language/de-f.php
 * Увеличен отступ для img.left и img.right
