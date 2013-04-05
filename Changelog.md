@@ -1,3 +1,8 @@
+**MaxSite CMS 0.821 5-04-2013**
+* Поправил верстку в D2 — перенес фон к BODY.
+* Добавил исправления в application/maxsite/admin/plugins/template_options/options.php для корректного переноса шаблона с «default»-схемы на shared.
+* В mso_create_list() для вывода title используется htmlspecialchars() вместо ms_strip().
+
 **MaxSite CMS 0.82 2-04-2013**
 * При использовании секционных опций (функция mso_section_to_array) для html-кода опции или если опция состоит из нескольких строк, её следует заключить между `_START_` и `_END_`.
 * Поправлен недочет верстки в плагине голосования samborsky_polls.
