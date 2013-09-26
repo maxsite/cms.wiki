@@ -1,6 +1,6 @@
 **MaxSite CMS 0.854 26-09-2013**
 * Поправил css/less-стили пагинации.
-* А вторасстановку тэгов добавил блоки (hgroup|section|header|footer|article|aside|nav|main)
+* В авторасстановку тэгов добавил блоки (hgroup|section|header|footer|article|aside|nav|main)
 * В mso_slug() добавил правила транслитерации румынских букв.
 * При построении меню функцией mso_menu_build() вместо _NR_ (перенос строки) можно использовать символ ~.
 * Обновление lessphp v0.4.0.
