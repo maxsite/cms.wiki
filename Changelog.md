@@ -1,3 +1,15 @@
+**MaxSite CMS 0.863 3-12-2014**
+* В admin-шаблоне исправил ошибку незакрытого /a
+* В common.php мелкие правки.
+* В mso_get_pages() правки по статусу поубликации.
+* Обновил версию jCarousel
+* Обновленный плагин auth_content от Ильи Земскова.
+* Bbcode новый код [p(класс)]
+* В плагине last_comments убрал лишний id="comment-' . $comments_id
+* В smtp_mail ошибочный $debug
+* Дата в комментариях без BR. Перенос в виде display:block в default\css-less\blocks\comments.less
+* В компоненте search-icons лелкая правка.
+
 **MaxSite CMS 0.862 7-03-2014**
 * В плагинах page_comments и page_views поправлен недочет для языкового перевода в t() и tf().
 * Заголовка по D3 переиграл/упростил каталоги для less-файлов.
