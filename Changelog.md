@@ -1,3 +1,8 @@
+Новая история изменения см. 
+Публичная версия: https://github.com/maxsite/cms/commits/master
+Версия для разработчиков: https://github.com/maxsite/cms/commits/dev
+
+
 **MaxSite CMS 0.863 3-12-2014**
 * В admin-шаблоне исправил ошибку незакрытого /a
 * В common.php мелкие правки.
